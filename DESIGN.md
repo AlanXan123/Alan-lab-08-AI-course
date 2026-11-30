@@ -60,3 +60,9 @@ Checkpoint parsing and argument validation finish before the output can be writt
 One unhandled failure is concurrent training processes writing to the same destination. Atomic replacement prevents a partly written JSON file, but the last successful writer can replace another valid result. Supporting concurrent writers would require a locking or compare-and-swap protocol and conflict tests. A hard process or power failure may also leave a temporary file; parent-directory durability and recovery from hardware failure are not guaranteed.
 
 ## 4. AI-use declaration
+
+I used OpenAI Codex to help implement and test this assignment. Codex transferred the learner functions from Lab 07 and produced the training, checkpoint and command-line modules, regression tests, dependency file and CI workflow. The supplied `lab08_core.py` was kept unchanged.
+
+Codex prepared initial drafts of the documentation. I reviewed and edited them to ensure that they accurately describe the submitted program and that I understand its design decisions.
+
+The program was tested locally, from a fresh clone, and through GitHub Actions on Windows and Ubuntu. The numerical example in the README came from an actual program execution.
